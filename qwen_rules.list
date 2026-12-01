@@ -19,7 +19,13 @@ DOMAIN-KEYWORD,alibaba
 DOMAIN-KEYWORD,qwen
 DOMAIN-KEYWORD,qianwen
 DOMAIN-KEYWORD,odps
+DOMAIN-KEYWORD,taobao
 
-# apple iMessage
+# Qwen server
+
+IP-CIDR,11.0.0.0/8
+
+
+# Apple iMessage
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,ess.apple.com
