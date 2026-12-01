@@ -7,7 +7,9 @@ DOMAIN-KEYWORD,gemini
 
 # Google
 DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleapis.com
 DOMAIN-KEYWORD,google
+
 
 # Antigravity
 DOMAIN-SUFFIX,run.app
