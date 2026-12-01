@@ -1,5 +1,5 @@
 # My loon rules
-# update: 2026-07-03
+# update: 2026-12-01
 
 # Anyrouter
 DOMAIN-SUFFIX,anyrouter.top
@@ -27,6 +27,11 @@ DOMAIN-SUFFIX,poe.com
 DOMAIN-KEYWORD,poe
 
 # gork+cursor
+DOMAIN-SUFFIX,x.ai
 DOMAIN-KEYWORD,gork
 DOMAIN-KEYWORD,cursor
-DOMAIN-SUFFIX,x.ai
+
+
+# Github
+DOMAIN-SUFFIX,github.com
+DOMAIN-KEYWORD,github
