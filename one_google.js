@@ -12,7 +12,7 @@ hostname = one.google.com
 let body = $response.body;
 if (body) {
   body = body
-    .replace(/30tb\.ai\.pro\.m/g, "30tb.m")
+    .replace(/g1\.ios\.30tb\.ai\.pro\.m/g, "g1.ai.ultra.3months_ip_90p.acq")    
     .replace(/g1\.ios\.20tb\.m\.v2/g, "com.google.GoogleMobile.30tb.m");
 }
 
